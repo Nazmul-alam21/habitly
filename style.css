@@ -1,0 +1,385 @@
+/* CSS Variables */
+
+:root {
+
+    --primary-color: #0B1F3A;
+    --secondary-color: #14B8A6;
+    --background-color: #F8FAFC;
+    --card-color: #FFFFFF;
+    --text-color: #64748B;
+
+    --hover-color: #0F766E;
+    --streak-background: #CCFBF1;
+    --border-color: #E2E8F0;
+
+    --spacing-small: 8px;
+    --spacing-medium: 16px;
+    --spacing-large: 24px;
+    --spacing-xl: 32px;
+
+    --border-radius: 12px;
+
+    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    --hover-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+
+}
+
+
+/* Universal Selector */
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+/* Body */
+
+body {
+
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: var(--background-color);
+    color: var(--primary-color);
+    line-height: 1.6;
+
+}
+
+
+/* Header */
+
+header {
+
+    background-color: var(--primary-color);
+    color: var(--card-color);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: var(--spacing-large) 8%;
+
+}
+
+header h1 {
+
+    font-size: 32px;
+    font-weight: 700;
+
+}
+
+header p {
+
+    font-size: 16px;
+    font-weight: 400;
+
+}
+
+
+/* Main Container */
+
+main {
+
+    max-width: 1200px;
+    margin: var(--spacing-xl) auto;
+    padding: 0 var(--spacing-large);
+
+}
+
+
+/* Section Headings */
+
+h2 {
+
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: var(--spacing-medium);
+
+}
+
+
+/* Daily Summary */
+
+.summary {
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-large);
+
+    margin-bottom: var(--spacing-xl);
+
+}
+
+.summary h2 {
+
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+
+}
+
+
+/* Summary Cards */
+
+.summary-card {
+
+    background-color: var(--card-color);
+
+    padding: var(--spacing-large);
+
+    border-radius: var(--border-radius);
+
+    box-shadow: var(--box-shadow);
+
+    text-align: center;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+
+}
+
+.summary-card h3 {
+
+    font-size: 16px;
+    font-weight: 500;
+
+    color: var(--text-color);
+
+    margin-bottom: var(--spacing-small);
+
+}
+
+.summary-card p {
+
+    font-size: 32px;
+    font-weight: 700;
+
+    color: var(--primary-color);
+
+}
+
+
+/* Summary Card Hover Effect */
+
+.summary-card:hover {
+
+    transform: translateY(-5px);
+    box-shadow: var(--hover-shadow);
+
+}
+
+
+/* Habits Section */
+
+.habits {
+
+    margin-top: var(--spacing-xl);
+
+}
+
+
+/* Habit Grid */
+
+.habit-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: var(--spacing-large);
+
+}
+
+
+/* Habit Cards */
+
+.habit-card {
+
+    background-color: var(--card-color);
+
+    padding: var(--spacing-large);
+
+    border-radius: var(--border-radius);
+
+    box-shadow: var(--box-shadow);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    gap: var(--spacing-medium);
+
+    border: 1px solid transparent;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+
+}
+
+
+/* Habit Card Hover Effect */
+
+.habit-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: var(--hover-shadow);
+
+    border-color: var(--secondary-color);
+
+}
+
+
+/* Habit Emoji */
+
+.habit-icon {
+
+    font-size: 42px;
+
+    width: 80px;
+    height: 80px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--background-color);
+
+    border-radius: 50%;
+
+}
+
+
+/* Habit Name */
+
+.habit-card h3 {
+
+    font-size: 20px;
+    font-weight: 600;
+
+    color: var(--primary-color);
+
+}
+
+
+/* Streak */
+
+.streak {
+
+    background-color: var(--streak-background);
+
+    color: var(--hover-color);
+
+    font-size: 14px;
+    font-weight: 600;
+
+    padding: var(--spacing-small) var(--spacing-medium);
+
+    border-radius: 20px;
+
+}
+
+
+/* Complete Button */
+
+.complete-btn {
+
+    width: 100%;
+
+    background-color: var(--secondary-color);
+
+    color: var(--primary-color);
+
+    padding: 12px var(--spacing-medium);
+
+    border: none;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    margin-top: auto;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease;
+
+}
+
+
+/* Button Hover Effect */
+
+.complete-btn:hover {
+
+    background-color: var(--hover-color);
+
+    color: var(--card-color);
+
+    transform: translateY(-2px);
+
+}
+
+
+/* Button Click Effect */
+
+.complete-btn:active {
+
+    transform: scale(0.97);
+
+}
+
+
+/* Keyboard Focus */
+
+.complete-btn:focus-visible {
+
+    outline: 3px solid var(--primary-color);
+
+    outline-offset: 4px;
+
+}
+
+
+/* Footer */
+
+footer {
+
+    text-align: center;
+
+    padding: var(--spacing-large);
+
+    margin-top: var(--spacing-xl);
+
+    color: var(--text-color);
+
+    font-size: 14px;
+
+    border-top: 1px solid var(--border-color);
+
+}
+
+footer a {
+
+    color: var(--primary-color);
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+}
+
+footer a:hover {
+
+    color: var(--hover-color);
+
+    text-decoration: underline;
+
+}

@@ -1,58 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Habitly</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
 
-        <!-- Header  -->
-        <header>
-            <h1>🌱 Habitly </h1>
-            <p>Tuesday, 15 December 2026</p>
-        </header>
+    <!-- Header -->
+    <header>
 
-        <!-- Summary row -->
+        <h1>🌱 Habitly</h1>
 
-        <main>
+        <p>Friday, 18 December 2026</p>
 
-            <section class="summary">
+    </header>
 
-                <h2>Daily Summary </h2>
+    <!-- Main Section -->
+    <main>
 
-                <div class="summary-card">
-                    
-                    <h3>Done Today</h3>
-                    <p>3/5</p>
+        <!-- Daily Summary -->
+        <section class="summary">
+
+            <h2>Daily Summary</h2>
+
+            <div class="summary-card">
+
+                <h3>Done Today</h3>
+                <p>3/5</p>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h3>Best Streak</h3>
+                <p>12 Days</p>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h3>This Week</h3>
+                <p>78%</p>
+
+            </div>
+
+        </section>
+
+        <!-- Habits Section -->
+        <section class="habits">
+
+            <h2>Today's Habits</h2>
+
+            <div class="habit-grid">
+
+                <!-- Habit Card 1 -->
+                <div class="habit-card">
+
+                    <span class="habit-icon">💧</span>
+
+                    <h3>Drink Water</h3>
+
+                    <p class="streak">🔥 7-day streak</p>
+
+                    <button type="button" class="complete-btn">
+                        Complete
+                    </button>
 
                 </div>
 
-                <div class="summary-card">
+                <!-- Habit Card 2 -->
+                <div class="habit-card">
 
-                    <h3>Best Streak</h3>
-                    <p>12 Days</p>
+                    <span class="habit-icon">📚</span>
+
+                    <h3>Read Books</h3>
+
+                    <p class="streak">🔥 12-day streak</p>
+
+                    <button type="button" class="complete-btn">
+                        Complete
+                    </button>
 
                 </div>
 
-                <div class="summary-card">
+                <!-- Habit Card 3 -->
+                <div class="habit-card">
 
-                    <h3>This Week</h3>
-                    <p>78%</p>
+                    <span class="habit-icon">🏋️</span>
+
+                    <h3>Exercise</h3>
+
+                    <p class="streak">🔥 5-day streak</p>
+
+                    <button type="button" class="complete-btn">
+                        Complete
+                    </button>
+
                 </div>
-            </section>
 
-            <!-- habits -->
-            <section class="habits">
-                <p>...</p>
-            </section>
+                <!-- Habit Card 4 -->
+                <div class="habit-card">
 
-        </main>
+                    <span class="habit-icon">💻</span>
 
-        <!-- footer -->
-        <footer>
-            <p>...</p>
-        </footer>
+                    <h3>Practice Coding</h3>
+
+                    <p class="streak">🔥 10-day streak</p>
+
+                    <button type="button" class="complete-btn">
+                        Complete
+                    </button>
+
+                </div>
+
+                <!-- Habit Card 5 -->
+                <div class="habit-card">
+
+                    <span class="habit-icon">🧘</span>
+
+                    <h3>Meditation</h3>
+
+                    <p class="streak">🔥 3-day streak</p>
+
+                    <button type="button" class="complete-btn">
+                        Complete
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            Built with the CodGen Frontend Internship |
+            <a href="https://codgen.in" target="_blank"
+                rel="noopener noreferrer">codgen.in</a>
+        </p>
+
+    </footer>
 
 </body>
+
 </html>
