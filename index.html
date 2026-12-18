@@ -4,55 +4,88 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Habitly</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
+        <div class="container">
+            <h1>🌱 Habitly</h1>
+            <time datetime="2026-12-18">Friday, 18 December 2026</time>
+        </div>
+    </header>
 
-        <!-- Header  -->
-        <header>
-            <h1>🌱 Habitly </h1>
-            <p>Tuesday, 15 December 2026</p>
-        </header>
-
-        <!-- Summary row -->
-
-        <main>
-
-            <section class="summary">
-
-                <h2>Daily Summary </h2>
-
+    <main class="container">
+        <section class="summary">
+            <h2>Daily Summary</h2>
+            <div class="grid">
                 <div class="summary-card">
-                    
-                    <h3>Done Today</h3>
-                    <p>3/5</p>
-
+                    <div>
+                        <h3>Done Today</h3>
+                        <p>3/5</p>
+                    </div>
+                    <span class="ring" style="--progress: 60%" aria-hidden="true">✓</span>
                 </div>
-
                 <div class="summary-card">
-
-                    <h3>Best Streak</h3>
-                    <p>12 Days</p>
-
+                    <div>
+                        <h3>Best Streak</h3>
+                        <p>12 Days</p>
+                    </div>
+                    <span class="ring" style="--progress: 100%" aria-hidden="true">★</span>
                 </div>
-
                 <div class="summary-card">
-
-                    <h3>This Week</h3>
-                    <p>78%</p>
+                    <div>
+                        <h3>This Week</h3>
+                        <p>78%</p>
+                    </div>
+                    <span class="ring" style="--progress: 78%" aria-hidden="true">↗</span>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <!-- habits -->
-            <section class="habits">
-                <p>...</p>
-            </section>
+        <section class="habits">
+            <h2>Today's Habits</h2>
+            <div class="grid">
+                <article>
+                    <span class="icon" aria-hidden="true">💧</span>
+                    <h3>Drink water</h3>
+                    <p>7-day streak</p>
+                    <button type="button">Complete</button>
+                </article>
 
-        </main>
+                <article>
+                    <span class="icon" aria-hidden="true">📚</span>
+                    <h3>Read 10 pages</h3>
+                    <p>12-day streak</p>
+                    <button type="button">Complete</button>
+                </article>
 
-        <!-- footer -->
-        <footer>
-            <p>...</p>
-        </footer>
+                <article>
+                    <span class="icon" aria-hidden="true">🏃</span>
+                    <h3>Morning run</h3>
+                    <p>4-day streak</p>
+                    <button type="button">Complete</button>
+                </article>
 
+                <article>
+                    <span class="icon" aria-hidden="true">💻</span>
+                    <h3>Practice coding</h3>
+                    <p>9-day streak</p>
+                    <button type="button">Complete</button>
+                </article>
+
+                <article>
+                    <span class="icon" aria-hidden="true">🧘</span>
+                    <h3>Meditate</h3>
+                    <p>3-day streak</p>
+                    <button type="button">Complete</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Built with the CodGen Frontend Internship | <a href="https://codgen.in">codgen.in</a>
+    </footer>
 </body>
 </html>
