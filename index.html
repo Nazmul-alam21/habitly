@@ -2,23 +2,20 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Habitly</title>
+    <title>Habitly | Daily Habit Tracker</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
         rel="stylesheet">
 
-    <!-- CSS -->
+    <!-- CSS File -->
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
@@ -26,35 +23,70 @@
     <!-- Header -->
     <header>
 
-        <h1>🌱 Habitly</h1>
+        <div class="container header-content">
 
-        <p>Friday, 18 December 2026</p>
+            <h1>
+                <span aria-hidden="true">🌱</span> Habitly
+            </h1>
+
+            <p>
+                <time datetime="2026-12-20">
+                    Sunday, 20 December 2026
+                </time>
+            </p>
+
+        </div>
 
     </header>
 
     <!-- Main Section -->
-    <main>
+    <main class="container">
 
         <!-- Daily Summary -->
-        <section class="summary">
+        <section class="summary" aria-labelledby="summary-title">
 
-            <h2>Daily Summary</h2>
+            <h2 id="summary-title">Daily Summary</h2>
 
+            <!-- Summary Card 1 -->
             <div class="summary-card">
+
+                <svg class="stat-icon" viewBox="0 0 24 24"
+                    aria-hidden="true">
+
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="m8 12 3 3 5-6"></path>
+
+                </svg>
 
                 <h3>Done Today</h3>
                 <p>3/5</p>
 
             </div>
 
+            <!-- Summary Card 2 -->
             <div class="summary-card">
+
+                <svg class="stat-icon" viewBox="0 0 24 24"
+                    aria-hidden="true">
+
+                    <path d="M7 3h10v5a5 5 0 0 1-10 0zM7 5H3c0 4 1 6 5 6m9-6h4c0 4-1 6-5 6m-4 2v5m-4 3h8m-6-3h4"></path>
+
+                </svg>
 
                 <h3>Best Streak</h3>
                 <p>12 Days</p>
 
             </div>
 
+            <!-- Summary Card 3 -->
             <div class="summary-card">
+
+                <svg class="stat-icon" viewBox="0 0 24 24"
+                    aria-hidden="true">
+
+                    <path d="M3 3v18h18M8 16v-5m5 5V5m5 11V8"></path>
+
+                </svg>
 
                 <h3>This Week</h3>
                 <p>78%</p>
@@ -64,86 +96,116 @@
         </section>
 
         <!-- Habits Section -->
-        <section class="habits">
+        <section class="habits" aria-labelledby="habits-title">
 
-            <h2>Today's Habits</h2>
+            <h2 id="habits-title">Today's Habits</h2>
 
             <div class="habit-grid">
 
                 <!-- Habit Card 1 -->
-                <div class="habit-card">
+                <article class="habit-card">
 
-                    <span class="habit-icon">💧</span>
+                    <span class="habit-icon water"
+                        aria-hidden="true">💧</span>
 
                     <h3>Drink Water</h3>
 
                     <p class="streak">🔥 7-day streak</p>
 
-                    <button type="button" class="complete-btn">
+                    <button type="button"
+                        class="complete-btn"
+                        aria-label="Complete Drink Water"
+                        aria-disabled="true">
+
                         Complete
+
                     </button>
 
-                </div>
+                </article>
 
                 <!-- Habit Card 2 -->
-                <div class="habit-card">
+                <article class="habit-card">
 
-                    <span class="habit-icon">📚</span>
+                    <span class="habit-icon reading"
+                        aria-hidden="true">📚</span>
 
                     <h3>Read Books</h3>
 
                     <p class="streak">🔥 12-day streak</p>
 
-                    <button type="button" class="complete-btn">
+                    <button type="button"
+                        class="complete-btn"
+                        aria-label="Complete Read Books"
+                        aria-disabled="true">
+
                         Complete
+
                     </button>
 
-                </div>
+                </article>
 
                 <!-- Habit Card 3 -->
-                <div class="habit-card">
+                <article class="habit-card">
 
-                    <span class="habit-icon">🏋️</span>
+                    <span class="habit-icon exercise"
+                        aria-hidden="true">🏋️</span>
 
                     <h3>Exercise</h3>
 
                     <p class="streak">🔥 5-day streak</p>
 
-                    <button type="button" class="complete-btn">
+                    <button type="button"
+                        class="complete-btn"
+                        aria-label="Complete Exercise"
+                        aria-disabled="true">
+
                         Complete
+
                     </button>
 
-                </div>
+                </article>
 
                 <!-- Habit Card 4 -->
-                <div class="habit-card">
+                <article class="habit-card">
 
-                    <span class="habit-icon">💻</span>
+                    <span class="habit-icon coding"
+                        aria-hidden="true">💻</span>
 
                     <h3>Practice Coding</h3>
 
                     <p class="streak">🔥 10-day streak</p>
 
-                    <button type="button" class="complete-btn">
+                    <button type="button"
+                        class="complete-btn"
+                        aria-label="Complete Practice Coding"
+                        aria-disabled="true">
+
                         Complete
+
                     </button>
 
-                </div>
+                </article>
 
                 <!-- Habit Card 5 -->
-                <div class="habit-card">
+                <article class="habit-card">
 
-                    <span class="habit-icon">🧘</span>
+                    <span class="habit-icon meditation"
+                        aria-hidden="true">🧘</span>
 
                     <h3>Meditation</h3>
 
                     <p class="streak">🔥 3-day streak</p>
 
-                    <button type="button" class="complete-btn">
+                    <button type="button"
+                        class="complete-btn"
+                        aria-label="Complete Meditation"
+                        aria-disabled="true">
+
                         Complete
+
                     </button>
 
-                </div>
+                </article>
 
             </div>
 
@@ -156,8 +218,11 @@
 
         <p>
             Built with the CodGen Frontend Internship |
-            <a href="https://codgen.in" target="_blank"
-                rel="noopener noreferrer">codgen.in</a>
+            <a href="https://codgen.in"
+                target="_blank"
+                rel="noopener noreferrer">
+                codgen.in
+            </a>
         </p>
 
     </footer>
